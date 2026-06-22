@@ -1,0 +1,11 @@
+# ESP-IDF build folders
+**/build/
+
+# ESP-IDF configuration files
+**/sdkconfig.old
+
+# Logs
+**/*.log
+
+# VS Code settings
+.vscode/
