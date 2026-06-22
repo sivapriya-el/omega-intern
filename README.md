@@ -32,7 +32,7 @@ Concepts Learned:
 
 2. Counter
 
-A binary counter implemented using LEDs.
+A binary counter implemented using LEDs. 
 
 Concepts Learned:
 
